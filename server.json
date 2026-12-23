@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "group.mindcrafters/sprout",
-  "version": "1.2.0",
+  "version": "1.2.3",
   "title": "Sprout: AI Finance & Cash Flow",
   "description": "Cash flow, spending, subscriptions and heads-ups from your US and Canadian banks; read-only access.",
   "websiteUrl": "https://sprout.mindcrafters.group/mcp?utm_source=mcp-registry",

@@ -1,6 +1,6 @@
 {
   "name": "sprout-finance",
-  "version": "1.2.0",
+  "version": "1.2.3",
   "description": "Cash flow, spending, subscriptions, heads-ups and transaction search from your connected US and Canadian bank accounts, with read-only bank access.",
   "mcpServers": {
     "sprout": {

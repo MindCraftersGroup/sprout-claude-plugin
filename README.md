@@ -15,7 +15,7 @@ Try asking: "Where did my money go last month?", "Which vendors did my business 
 
 ## What it includes
 
-- A remote MCP server, `https://api-sprout.mindcrafters.group/mcp`, with read-only finance tools (`list_accounts`, `get_cash_flow`, `get_spending_breakdown`, `get_period_totals`, `compare_periods`, `search_transactions`, `get_recurring_charges`, `find_unusual_transactions`, `get_signals`, `get_data_health`, `open_sprout`, and others), `update_settings`, which saves your default reporting period, and change tools that run only when you ask: `set_transaction_category`, `annotate_transaction`, `set_subscription_state`, and `dismiss_signal`. The first change asks you to allow Claude once in Sprout (More › Assistant changes).
+- A remote MCP server, `https://api-sprout.mindcrafters.group/mcp`, with read-only finance tools (`list_accounts`, `get_totals`, `get_spending_breakdown`, `search_transactions`, `get_recurring_charges`, `find_unusual_transactions`, `get_signals`, `get_data_health`, `open_sprout`, and others), `update_settings`, which saves your default reporting period, and change tools that run only when you ask: `update_transaction`, `set_subscription_state`, and `dismiss_signal`. The first change asks you to allow Claude once in Sprout (More › Assistant changes).
 - Five skills: `get-started`, `money-review`, `subscription-review`, `charge-review`, and `weekly-check-in`.
 
 ## Requirements

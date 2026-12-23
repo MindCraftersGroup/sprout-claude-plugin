@@ -15,10 +15,10 @@ Use this skill right after Sprout is installed, or when the person asks how to u
 2. Ask one question, unless they already said: "What would you like to review first: personal spending, business cash flow, subscriptions and bills, or balances?"
 3. Call `list_accounts`. If no accounts are connected, call `open_sprout` with `{"view": "accounts"}` and tell the person to choose to connect a bank there; Sprout opens a secure browser tab for the bank connection. If their bank isn't listed yet, they can keep their Sprout account and try again later. Stop here until they have connected one.
 4. For a personal-only or business-only review, use accounts the person identified; if unknown, ask which connected accounts to include. Do not classify an account from its name alone. Pass each selected `accountId` to the data tools. Use `get_data_health` if history is incomplete or a bank is still syncing. Answer their choice in two or three sentences:
-   - Where the money goes: `get_cash_flow` for the current month (income, spending, net, and the largest category).
-   - Business cash flow: `get_cash_flow` and, when helpful, `get_spending_breakdown` by counterparty for vendor spending. These are bank transactions, not accounting profit.
+   - Where the money goes: `get_totals` for the current month (income, spending, net, and the largest category).
+   - Business cash flow: `get_totals` and, when helpful, `get_spending_breakdown` by counterparty for vendor spending. These are bank transactions, not accounting profit.
    - Subscriptions and bills: `get_recurring_charges` (detected repeating charges and their estimated annualized cost, separated by currency).
-   - What's due soon: `get_upcoming_charges` (recurring charges expected in the next days, with estimated dates).
+   - What's due soon: `get_recurring_charges` with `dueWithinDays` (recurring charges expected in the next days, with estimated dates).
    - A weekly check-in: `get_weekly_recap` (last week against the week before, top categories, and upcoming bills).
    - What needs attention now: `get_signals` (bills due with a warning when the account may not cover them, price increases, new subscriptions, fees, possible double charges, large charges).
    - Balances: the balances from `list_accounts`.
